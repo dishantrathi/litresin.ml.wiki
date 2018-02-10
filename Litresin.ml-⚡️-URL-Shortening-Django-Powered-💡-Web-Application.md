@@ -1,5 +1,3 @@
-# Litresin.ml ⚡️ URL Shortening Django Powered 💡 Web Application
-
 [Dishant Rathi](https://www.dishantrathi.tk)  [@techiedishant](https://www.twitter.com/techiedishant)
 
 A python-django powered web application which can shorten long url's in seconds, designed on Bootstrap 4.
